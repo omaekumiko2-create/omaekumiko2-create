@@ -18,5 +18,5 @@ status       loading into the cannon, preparing for takeoff
 ```
 
 <p align="left">
-  <img src="assets/mygo-pixel.gif" alt="MyGO!!!!! — Tomori, Anon, Rana, Soyo, Taki" height="96" />
+  <img src="assets/ave-mujica-pixel.gif" alt="Ave Mujica — Uika, Mutsumi, Saki, Umiri, Nyamu" height="96" />
 </p>
