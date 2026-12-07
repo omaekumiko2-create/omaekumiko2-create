@@ -18,5 +18,5 @@ status       loading into the cannon, preparing for takeoff
 ```
 
 <p align="left">
-  <img src="https://count.getloli.com/get/@omaekumiko2-create?theme=nixietube-1&padding=7&scale=0.5&darkmode=auto" alt="Nixie Tube Visitor Counter" />
+  <img src="assets/mygo-pixel.gif" alt="MyGO!!!!! — Tomori, Anon, Rana, Soyo, Taki" height="96" />
 </p>
